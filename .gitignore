@@ -1,0 +1,42 @@
+# Python virtual environment
+.venv/
+env/
+venv/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Environment files
+.env
+*.env
+
+# SQLite database files
+instance/
+*.db
+*.sqlite3
+
+# Flask cache / logs
+*.log
+
+# Node modules
+frontend/node_modules/
+npm-debug.log
+
+# Build outputs
+dist/
+build/
+
+# Vite environment files
+frontend/.env
+frontend/.env.*.local
+
+# IDE / editor settings
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db

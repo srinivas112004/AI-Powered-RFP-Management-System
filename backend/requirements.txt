@@ -1,0 +1,10 @@
+Flask
+Flask-Cors
+Flask-SQLAlchemy
+python-dotenv
+SQLAlchemy
+google-generativeai
+IMAPClient
+email-validator
+requests
+
