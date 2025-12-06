@@ -89,7 +89,7 @@ pip install -r requirements.txt
 
 ---
 
-# 📄 .env.example (required by assignment)
+# 📄 .env.example 
 
 The repo includes a `.env.example` file listing all environment variables **with no secrets**.
 
