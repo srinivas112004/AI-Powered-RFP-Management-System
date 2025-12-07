@@ -116,14 +116,19 @@ IMAP_PASSWORD=
 Create your actual `.env` by copying:
 
 ```
-cp .env.example .env
+cp .env.example .env # Mac or Linux 
+ 
+         or
+
+copy .env.example .env # Windows 
+
 ```
 
 And filling your values.
 
 ---
 
-### Seed vendors
+### Seed vendors 
 ```
 python seeds.py
 ```
