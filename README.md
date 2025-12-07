@@ -82,8 +82,13 @@ cd "AI-Powered RFP Management System"
 # 2. Backend Setup
 ```
 cd backend
+
 python -m venv .venv
+
 .venv\Scripts\activate   # Windows
+
+source .venv/bin/activate #Mac or Linux 
+
 pip install -r requirements.txt
 ```
 
@@ -105,7 +110,7 @@ IMAP_HOST=imap.gmail.com
 IMAP_USER=
 IMAP_PASSWORD=
 
-DATABASE_URL=sqlite:///dev.db
+
 ```
 
 Create your actual `.env` by copying:
