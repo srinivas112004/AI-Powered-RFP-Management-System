@@ -99,6 +99,10 @@ pip install -r requirements.txt
 The repo includes a `.env.example` file listing all environment variables **with no secrets**.
 
 ```
+# Flask / DB
+FLASK_ENV=development
+DATABASE_URL=sqlite:///dev.db
+
 GEMINI_API_KEY=
 
 SMTP_HOST=smtp.gmail.com
